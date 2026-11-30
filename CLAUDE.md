@@ -109,7 +109,7 @@ the routed page renders its notice instead of a fetch error.
 
 ### TEA CAMPUS discipline files (`scripts/etl-campus.ts`)
 
-- Files are `CAMPUS_summary_YY.csv` in OneDrive `Clients\NLC\Dallas\PowerBI\`, where YY is
+- Files are `CAMPUS_summary_YY.csv` in OneDrive `Clients\LSJA\Dallas\PowerBI\`, where YY is
   the school year's end (`_26` = 2025-26), and each must be listed in
   `scripts/download-sharepoint-files.ts`. Loaded: 2017-18 through 2025-26.
 - **TEA changed the layout with 2024-25:** no `HEADING` column, a new `INDICATOR` column
@@ -174,7 +174,7 @@ boundaries with `python scripts/build-zcta-geojson.py <county GEOID> <slug>`.
 This repository was rebuilt on 2026-11-18. An early commit had stored raw client source files in Git LFS; deleting them from the tree did not remove them from GitHub, and they stayed downloadable from the public repo. The repo was recreated under the same name with the same history and no LFS objects, and the old copy was deleted. Old commits still show LFS pointer files under `data/source/`; they point at nothing.
 
 - Never commit source files, and never add Git LFS to this repo. Source files live in OneDrive and are downloaded at run time.
-- The refresh needs four repo secrets (`SHAREPOINT_CLIENT_ID`, `SHAREPOINT_CLIENT_SECRET`, `SHAREPOINT_TENANT_ID`, `SHAREPOINT_DRIVE_ID`) and two repo variables (`SHAREPOINT_SOURCE_BASE_PATH`, `SHAREPOINT_TJJD_FILE_PATH`).
+- The refresh needs four repo secrets (`SHAREPOINT_CLIENT_ID`, `SHAREPOINT_CLIENT_SECRET`, `SHAREPOINT_TENANT_ID`, `SHAREPOINT_DRIVE_ID`) and two repo variables (`SHAREPOINT_SOURCE_BASE_PATH`, `SHAREPOINT_TJJD_FILE_PATH`). Both point under OneDrive `/Clients/LSJA/Dallas/` (renamed from `/Clients/NLC/` on 2026-11-30). If that folder is ever moved or renamed again, update both variables or the nightly refresh fails.
 - Setting a variable whose value starts with `/` from Git Bash rewrites it to `C:/Program Files/Git/...`. Run `export MSYS_NO_PATHCONV=1` first, or set it in the GitHub web page.
 - The Vercel project is `youth-safety-dashboards` (with an s). Running `vercel git connect` in a folder with no `.vercel/` creates a second project.
 

@@ -45,7 +45,7 @@ async function getAccessToken(): Promise<string> {
  * Download a file from OneDrive/SharePoint via Microsoft Graph API.
  * Uses direct drive access (works for both personal OneDrive and SharePoint doc libraries).
  * @param driveId - Drive ID (personal OneDrive or SharePoint document library)
- * @param itemPath - Path to the file within the drive (e.g. "/Clients/NLC/Dallas/PowerBI/data.xlsx")
+ * @param itemPath - Path to the file within the drive (e.g. "/Clients/LSJA/Dallas/PowerBI/data.xlsx")
  * @returns Buffer containing the file contents
  */
 export async function downloadSharePointFile(
