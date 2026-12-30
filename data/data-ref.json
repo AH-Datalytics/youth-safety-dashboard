@@ -1,20 +1,20 @@
 {
-  "commit": "50d3a0204e82f19ef993380ad47dbf607f81dbe4",
-  "created": "2026-12-29T12:47:07Z",
+  "commit": "e8dcd6b1c89105df6993d4b9a299aef8159f5271",
+  "created": "2026-12-30T13:19:18Z",
   "files": {
-    "data/generated/dallas/311-data.json.gz": "4062351e2b1dd5c7350595d02c773b2c11f263d6",
-    "data/generated/dallas/arrests-data.json.gz": "2e5e75fde235235d7058f57ad0a46554494c2da0",
-    "data/generated/dallas/campus-data.json.gz": "c5046a7978ad8c1f402749ede69c16369d56ed5a",
-    "data/generated/dallas/cfs-data.json.gz": "18d332ac540573c7c98a825d1fc5cd0ea7338058",
-    "data/generated/dallas/incidents-data.json.gz": "eebff34db49d4d82154935d0f5669df43dd7aa87",
-    "data/generated/dallas/overview-summary-data.json.gz": "c000b724a3194c5c3331e92209d3010d93d3180f",
-    "data/generated/dallas/tjjd-data.json.gz": "b3ac57978a4b005a1e6e2c3e6defef1794ed7ed4",
-    "data/generated/tarrant/311-data.json.gz": "fe7d3d07ef577c5998f3c39549bdaa9e1ebdca61",
-    "data/generated/tarrant/arrests-data.json.gz": "3dddcf10ebb18f2cded351f060755fe76639cc69",
-    "data/generated/tarrant/campus-data.json.gz": "dedbb23abd08efddd72490f8b8bdcfee269ff196",
-    "data/generated/tarrant/cfs-data.json.gz": "f7c19b545752e7b688e80f0309697fec221365e9",
-    "data/generated/tarrant/incidents-data.json.gz": "eb063b9d493dd236b429a43b9593639cd7448bec",
-    "data/generated/tarrant/overview-summary-data.json.gz": "ba140dea6308b2857d5ce8ce6186d7b7a245313a",
-    "data/generated/tarrant/tjjd-data.json.gz": "b902f21efb8346b4ab2d86765146d79d1e5c5237"
+    "data/generated/dallas/311-data.json.gz": "66a714d4231b99d85d2e7348719f2988b61ddaf6",
+    "data/generated/dallas/arrests-data.json.gz": "7d1d36c029f65dde9c036bb45ed39f223cf958df",
+    "data/generated/dallas/campus-data.json.gz": "f935cb2de75246ae41fc42b85cc8bf28575280a5",
+    "data/generated/dallas/cfs-data.json.gz": "e205e4ca6ad3a47fa5c44882a4cab807c9d2dffc",
+    "data/generated/dallas/incidents-data.json.gz": "0f4563e1ed522989be9bee6b59ec030b03ae032f",
+    "data/generated/dallas/overview-summary-data.json.gz": "8acdc0303a86dad20341f4a4aa4e68e9a3557e39",
+    "data/generated/dallas/tjjd-data.json.gz": "8fb3a137c06f3b82b8fb8b49c3d69f576fe9bfd4",
+    "data/generated/tarrant/311-data.json.gz": "61bcd852fa5863079b5ca7c4a8bcddbf7732ecc4",
+    "data/generated/tarrant/arrests-data.json.gz": "91dcb43f078b36015e2cceb969d6b506cc7fb08e",
+    "data/generated/tarrant/campus-data.json.gz": "79d0b599e46871ef8673d812e51a88d2efb954ce",
+    "data/generated/tarrant/cfs-data.json.gz": "ffe7111455ce0a30e5186a1c4163e2db8ea826cc",
+    "data/generated/tarrant/incidents-data.json.gz": "2aaf50081745f243723f55c68d17884730c15e83",
+    "data/generated/tarrant/overview-summary-data.json.gz": "e023e74c9dc448457cf774e2852096ef81394a66",
+    "data/generated/tarrant/tjjd-data.json.gz": "085984f6bf77b3317fabcb7db1386d2e4566b739"
   }
 }
